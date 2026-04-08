@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muzammil | Frontend Developer</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Background Animation -->
+    <div class="bg-animated">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav id="navbar" class="glass-nav">
+        <div class="nav-container">
+            <a href="#home" class="logo">Mohd Muzammil<span>.</span></a>
+            <div class="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content reveal">
+            <span class="greeting">Hello, I'm</span>
+            <h1 class="name">Mohd Muzammil</h1>
+            <h2 class="typing-container">a <span class="typing-text"></span><span class="cursor">&nbsp;</span></h2>
+            <p class="hero-desc">Crafting beautiful, modern, and high-performance digital experiences. Specializing in
+                future-ready web applications.</p>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn primary-btn">View My Work <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#contact" class="btn secondary-btn glass-btn">Contact Me</a>
+            </div>
+        </div>
+        <div class="hero-visual reveal right">
+            <div class="hero-image-container glass-card">
+                <div class="hero-image-placeholder">
+                    <i class="fa-solid fa-code icon-massive"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2 class="section-title reveal">About <span>Me</span></h2>
+        <div class="about-container">
+            <div class="about-content glass-card reveal">
+                <p>Hello! I am a passionate <strong>BCA Student</strong> and a self-taught <strong>Frontend
+                        Developer</strong>.</p>
+                <p>I have a deep interest in modern UI/UX design, and I love bringing designs to life through clean,
+                    efficient, and scalable code. My goal is to build web applications that not only look visually
+                    stunning—often inspired by top-tier design like Apple's—but also provide flawless user experiences.
+                </p>
+                <p>Beyond coding, I am constantly learning about new trends in the web development ecosystem, such as AI
+                    integration, advanced animations, and robust frontend architectures.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2 class="section-title reveal">Featured <span>Projects</span></h2>
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card glass-card reveal">
+                <div class="project-image">
+                    <div class="img-placeholder weather-bg">
+                        <i class="fa-solid fa-cloud-sun-rain"></i>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3 class="project-title">Advanced Weather App</h3>
+                    <p class="project-desc">A premium weather application offering real-time data, AI-powered advice,
+                        dynamic background changes based on weather conditions, and a 5-day forecast.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">CSS3</span>
+                        <span class="tech-tag">Vanilla JS</span>
+                        <span class="tech-tag">OpenWeather API</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn-sm"><i class="fa-solid fa-desktop"></i> Live Demo</a>
+                        <a href="#" class="btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card glass-card reveal">
+                <div class="project-image">
+                    <div class="img-placeholder resume-bg">
+                        <i class="fa-solid fa-file-lines"></i>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3 class="project-title">AI Resume Generator</h3>
+                    <p class="project-desc">A modern tool to generate ATS-friendly resumes. Features real-time previews,
+                        multiple templates, and premium PDF export functionalities.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">CSS3</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">AI Integration</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn-sm"><i class="fa-solid fa-desktop"></i> Live Demo</a>
+                        <a href="#" class="btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <h2 class="section-title reveal">My <span>Skills</span></h2>
+        <div class="skills-container reveal">
+            <div class="skills-category glass-card">
+                <h3>Frontend Development</h3>
+                <div class="skills-list">
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span><i class="fa-brands fa-html5 skill-icon html-color"></i> HTML5</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" data-width="95%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span><i class="fa-brands fa-css3-alt skill-icon css-color"></i> CSS3 (Tailwind,
+                                SCSS)</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" data-width="85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span><i class="fa-brands fa-js skill-icon js-color"></i> JavaScript (ES6+)</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" data-width="80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span><i class="fa-solid fa-mobile-screen-button skill-icon react-color"></i> Responsive
+                                Design</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" data-width="90%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2 class="section-title reveal">Get In <span>Touch</span></h2>
+        <div class="contact-container">
+            <div class="contact-info glass-card reveal left">
+                <h3>Let's Connect</h3>
+                <p>I'm currently open to new opportunities, internships, and collaborations. Feel free to reach out!</p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>muzammil@example.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>India</span>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-btn glass-btn" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" class="social-btn glass-btn" aria-label="LinkedIn"><i
+                            class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" class="social-btn glass-btn" aria-label="Twitter"><i
+                            class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+
+            <form class="contact-form glass-card reveal right" id="contact-form">
+                <div class="form-group">
+                    <input type="text" id="name" required placeholder=" ">
+                    <label for="name">Your Name</label>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" required placeholder=" ">
+                    <label for="email">Your Email</label>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" required placeholder=" " rows="5"></textarea>
+                    <label for="message">Your Message</label>
+                </div>
+                <button type="submit" class="btn primary-btn submit-btn">
+                    Send Message <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer glass-nav">
+        <p>&copy; <span id="year"></span> Muzammil. All Rights Reserved.</p>
+        <p class="footer-sub">Designed with <i class="fa-solid fa-heart" style="color:var(--accent-color)"></i> Mohd
+            Muzammil</p>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
